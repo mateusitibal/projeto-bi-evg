@@ -1,0 +1,152 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1032.3001074604565,
+            "y": 145.12887442137048
+          },
+          "nodeIndex": "DimConteudista",
+          "nodeLineageTag": "f048288d-240e-42aa-9e79-fb519a395f1c",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 432.12489661370557,
+            "y": 728.38778074938386
+          },
+          "nodeIndex": "DimCurso",
+          "nodeLineageTag": "14418a93-ce98-4685-b731-8d9525f1b4a8",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1203.1682405825861,
+            "y": 776.72349488214093
+          },
+          "nodeIndex": "DimEndereco",
+          "nodeLineageTag": "976d5c4d-7482-4f76-bc98-811fc30a79dc",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 857.75126998927965,
+            "y": 0
+          },
+          "nodeIndex": "DimEsfera",
+          "nodeLineageTag": "9c806d3f-283e-4586-8a83-98a58d97b9c0",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 814.09253964941638,
+            "y": 754.4078691736413
+          },
+          "nodeIndex": "DimInstituicao",
+          "nodeLineageTag": "718a60df-efe4-4e55-86d7-3f09c1e19148",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 144.93101207948195,
+            "y": 381.75896353654235
+          },
+          "nodeIndex": "DimPessoa",
+          "nodeLineageTag": "18141df5-d697-4386-b709-30fcb91d25b7",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 924.547976170179,
+            "y": 553.12520447891654
+          },
+          "nodeIndex": "DimPoder",
+          "nodeLineageTag": "815e212a-e64a-486c-81a0-f4b7a8ce7065",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1015.7079260203989,
+            "y": 390.10079144902073
+          },
+          "nodeIndex": "DimTematica",
+          "nodeLineageTag": "35b7a3fb-1f2b-490f-bcce-52ded850dcca",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 523.92082671246783,
+            "y": 0
+          },
+          "nodeIndex": "DimTurma",
+          "nodeLineageTag": "ed1eae57-4a40-41ab-a970-4951794eff33",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 586.44132155815339,
+            "y": 234.10822323770626
+          },
+          "nodeIndex": "fMatricula",
+          "nodeLineageTag": "899acf41-00f0-4bf1-bf5d-1cd2d574d6db",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Todas as tabelas",
+      "zoomValue": 79.553182037699841,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas as tabelas",
+  "defaultDiagram": "Todas as tabelas"
+}

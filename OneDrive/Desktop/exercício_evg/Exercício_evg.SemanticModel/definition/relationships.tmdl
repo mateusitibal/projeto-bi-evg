@@ -1,0 +1,52 @@
+relationship c47b30ba-c45d-4851-a0c2-a9ae2bd2644c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fMatricula.dt_matricula
+	toColumn: LocalDateTable_9585c5e1-e010-462f-bf0a-cd8013e6d36e.Date
+
+relationship 876a3050-973c-4de8-96f4-f1ddbe2252af
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fMatricula.dt_fim
+	toColumn: LocalDateTable_45996977-5491-40c9-9e0c-ab2b309b23a5.Date
+
+relationship AutoDetected_6bc62cc9-04b4-41e4-be5f-4dcdc3d1707d
+	fromColumn: fMatricula.cod_turma
+	toColumn: DimTurma.cod_turma
+
+relationship AutoDetected_89567f10-178c-4e04-bdd2-d4970673a4cb
+	fromColumn: fMatricula.cod_curso
+	toColumn: DimCurso.cod_curso
+
+relationship AutoDetected_82ef7067-22eb-4a51-b416-da91d1318728
+	fromColumn: fMatricula.codigo_pessoa
+	toColumn: DimPessoa.codigo_pessoa
+
+relationship e17f12fc-e127-eaeb-f63f-3d3c0ce23ca8
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: DimConteudista.conteudista
+	toColumn: fMatricula.conteudista
+
+relationship 4629570f-91b7-26be-c324-08565253a37e
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: DimEsfera.esfera
+	toColumn: fMatricula.esfera
+
+relationship 975b5515-58f8-2309-f3b8-9e51a5013da8
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: DimInstituicao.instituicao
+	toColumn: fMatricula.instituicao
+
+relationship 1d86a5c6-b6ae-a378-f39d-b43072f1ccba
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: DimPoder.poder
+	toColumn: fMatricula.poder
+
+relationship ee72f63f-6fb7-b5fa-e4ea-76549a823471
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: DimTematica.tematica
+	toColumn: fMatricula.tematica
+

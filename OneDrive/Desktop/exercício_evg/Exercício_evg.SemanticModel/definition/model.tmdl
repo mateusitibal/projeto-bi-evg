@@ -1,0 +1,30 @@
+model Model
+	culture: pt-BR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: pt-BR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["fMatricula","DimCurso","DimTurma","DimPessoa","DimInstituicao","DimConteudista","DimPoder","DimEsfera","DimEndereco","DimTematica"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table fMatricula
+ref table DateTableTemplate_6244226f-f1fa-428f-a3ab-1bfed4f87c90
+ref table LocalDateTable_9585c5e1-e010-462f-bf0a-cd8013e6d36e
+ref table LocalDateTable_45996977-5491-40c9-9e0c-ab2b309b23a5
+ref table DimCurso
+ref table DimTurma
+ref table DimPessoa
+ref table DimInstituicao
+ref table DimConteudista
+ref table DimPoder
+ref table DimEsfera
+ref table DimEndereco
+ref table DimTematica
+
+ref cultureInfo pt-BR
+
